@@ -1,0 +1,73 @@
+{
+  "guruhlar": [
+    {
+      "nomi": "Axborot kompetentsiyasi",
+      "savollar_soni": 20,
+      "savollar": [
+        "Internetdan topilgan ma'lumotlarning ishonchliligini qanday tekshirasiz?",
+        "Katta matndan kerakli ma'lumotni tez topish uchun?",
+        "Noma'lum email havolani ochish kerakmi?",
+        "Ma'lumotlarni saqlashning eng xavfsiz usuli?",
+        "Ilmiy ishda internet manbalarini qanday ko'rsatish kerak?",
+        "Parolni yaratishda eng xavfsiz variant?",
+        "Google Scholar nima uchun ishlatiladi?",
+        "PDF faylning asosiy afzalligi?",
+        "Axborot manbayi ishonchli ekanini qanday bilish mumkin?",
+        "Plagiat nima?",
+        "Google Drive asosiy vazifasi?",
+        "Excel da summani hisoblash formulasi?",
+        "Axborotni to'g'ri taqdim etish tamoyili?",
+        "Wikipedia ilmiy ishda to'g'ridan-to'g'ri iqtibos uchun ishlatilishi mumkinmi?",
+        "Onlayn kutubxonalarning asosiy afzalligi?",
+        "Ma'lumotlarni zaxiralash (backup) nima uchun muhim?",
+        "Email xavfsizligi uchun nima qilish kerak?",
+        "Google Scholar va oddiy Google farqi?",
+        "Infografika yaratish maqsadi?",
+        "Axborotni tanqidiy baholash deganda nima tushuniladi?"
+      ]
+    },
+    {
+      "nomi": "VARK modal test",
+      "savollar_soni": 16,
+      "savollar": [
+        "Yangi mavzuni o'rganishda qaysi usulni afzal ko'rasiz?",
+        "Ma'lumotni eslab qolish uchun nima qilasiz?",
+        "Yo'lni tushuntirishda qaysi usulni tanlaysiz?",
+        "Kitobni eslaysizmi?",
+        "Yangi dastur bilan ishlashni o'rganishda?",
+        "Ma'ruzada qanday yozuv olasiz?",
+        "Yangi odamni eslashda nimasi esda qoladi?",
+        "Bo'sh vaqtingizda nima qilasiz?",
+        "Muammoni hal qilishda?",
+        "Taqdimot tayyorlashda?",
+        "Restaurant menyusidan ovqat tanlashda?",
+        "Mehmon uchun ko'cha nomini qanday aytasiz?",
+        "Narsaning ishlashini o'rganish?",
+        "Sport qoidalarini o'rganish?",
+        "Eng yaxshi dam olish turi?",
+        "Imtihonga qanday tayyorlanasiz?"
+      ]
+    },
+    {
+      "nomi": "Raqamli texnologiyalar",
+      "savollar_soni": 15,
+      "savollar": [
+        "Google Docs da birgalikda ishlash mumkinmi?",
+        "Canva nima uchun ishlatiladi?",
+        "QR kod nima?",
+        "Zoom da screen sharing nima uchun?",
+        "Google Classroom asosan nima uchun?",
+        "Kahoot platformasi nima?",
+        "Padlet nima uchun?",
+        "Google Forms yordamida?",
+        "YouTube da vaqt belgisi bilan ulashish mumkinmi?",
+        "Ctrl+C va Ctrl+V nima qiladi?",
+        "Animatsiya qo'shish nima uchun foydali?",
+        "Telegram guruhlarda fayl ulashish mumkinmi?",
+        "Google Drive da qanday ulashish mumkin?",
+        "Videokonferensiyada mikrofon o'chirish nima uchun?",
+        "Smartfon yordamida qanday kontent yaratish mumkin?"
+      ]
+    }
+  ]
+}
